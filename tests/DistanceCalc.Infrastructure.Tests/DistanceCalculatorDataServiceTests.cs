@@ -1,8 +1,3 @@
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 using DistanceCalc.Application.Interfaces.Persistence.DataServices.Distance.Queries;
 using DistanceCalc.Domain;
 using DistanceCalc.Infrastructure.Persistence.DataServices.Distance.Queries;
