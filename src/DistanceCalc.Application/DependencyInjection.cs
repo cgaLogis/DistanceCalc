@@ -1,9 +1,9 @@
 using System.Reflection;
+using DistanceCalc.Application.Interfaces;
 using FluentValidation;
 using MediatR;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
-using DistanceCalc.Application.Interfaces;
 
 namespace DistanceCalc.Application;
 

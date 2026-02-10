@@ -1,9 +1,9 @@
 using System.Net;
-using FluentAssertions;
-using Microsoft.AspNetCore.Mvc;
 using DistanceCalc.Api.Extensions;
 using DistanceCalc.Application.Models;
 using DistanceCalc.Application.Models.Enumerations;
+using FluentAssertions;
+using Microsoft.AspNetCore.Mvc;
 using Xunit;
 
 namespace DistanceCalc.Api.Tests.Extensions;

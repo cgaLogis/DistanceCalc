@@ -1,6 +1,6 @@
 using System.Diagnostics.CodeAnalysis;
-using Microsoft.Extensions.Logging;
 using DistanceCalc.Application.Interfaces.Services;
+using Microsoft.Extensions.Logging;
 
 namespace DistanceCalc.Infrastructure.Services;
 

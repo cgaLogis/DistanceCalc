@@ -1,7 +1,7 @@
 using System.Net;
-using Microsoft.AspNetCore.Mvc;
 using DistanceCalc.Application.Models;
 using DistanceCalc.Application.Models.Enumerations;
+using Microsoft.AspNetCore.Mvc;
 
 namespace DistanceCalc.Api.Extensions;
 

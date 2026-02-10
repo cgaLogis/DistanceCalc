@@ -5,7 +5,7 @@ using Microsoft.AspNetCore.Mvc;
 
 namespace DistanceCalc.Api.Controllers;
 
-[Route("api/[controller]")]
+[Route("api/distance")]
 [ApiController]
 public class DistanceController : ControllerBase
 {

@@ -14,7 +14,7 @@ namespace DistanceCalc.Application.Endpoints.Distance.Queries
         }
         public async Task<EndpointResult<DistanceViewModel>> Handle(DistanceQuery request, CancellationToken cancellationToken)
         {
-           var result = await _distanceCalculatorService.ExecuteAsync(request.Point1, request.Point2, cancellationToken);
+            var result = await _distanceCalculatorService.ExecuteAsync(request.Point1, request.Point2, cancellationToken);
             return new EndpointResult<DistanceViewModel>(new DistanceViewModel
             {
                 Distance = result
